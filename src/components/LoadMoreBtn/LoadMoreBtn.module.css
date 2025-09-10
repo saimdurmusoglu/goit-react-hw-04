@@ -1,0 +1,22 @@
+.more {
+  margin: 24px auto;
+  display: block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.more:hover {
+  background: #1d4ed8;
+}
+
+.more:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
